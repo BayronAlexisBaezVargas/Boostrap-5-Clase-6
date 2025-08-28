@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <!-- Barra nav -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Mi sitio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active"href="#">inicio</a></li>
+                    <li class="nav-item"><a class="nav-link"href="">proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link"href="">contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    
+    
+    </nav>
+    <div class="container my-5">
+        <!-- Cabecera -->
+
+        <div class="text-center mb-5">
+
+            <h1 class="text-primary">Bienvenido a Boostrap 5.3</h1>
+            <p class="lead">Este es un ejemplo de los componentes mas utilizado de Boostrap</p>
+            <span class="badge bg-success">Version educativa</span>
+        </div>
+        <!-- Alertas -->
+        <div class="alert alert-warning text-center" role="alert">
+            Ten paciencia estamos aprendiando a usar bootstrap 5
+        </div>
+        <!-- Grid3 columnas -->
+
+        <div class="row">
+            <!-- Columna 1 -->
+             <div class="col-md-4">
+                <div class="card mb-4 ">
+                    <img height="150"   class="card-img-top"src="https://i.pinimg.com/236x/05/49/86/05498664d54894f92c6523c50c1eb9e6.jpg" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Gatito combo</h5>
+                        <p class="card-text"> Gato pegando un combo porque esta enojado</p>
+                        <a href="#" class="btn btn-outline-primary">Ver más</a>
+                    </div>
+
+                </div>
+             </div>
+
+             <!-- Columna 2 -->
+             <div class="col-md-4">
+                <div class="card mb-4 ">
+                    <img height="150"   class="card-img-top"src="https://i.pinimg.com/236x/05/49/86/05498664d54894f92c6523c50c1eb9e6.jpg" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Gatito combo</h5>
+                        <p class="card-text"> Gato pegando un combo porque esta enojado</p>
+                        <a href="#" class="btn btn-outline-danger">Ver más</a>
+                    </div>
+
+                </div>
+             </div>
+
+             <!-- Columna 3 -->
+             <div class="col-md-4">
+                <div class="card mb-4 ">
+                    <img height="150"   class="card-img-top"src="https://i.pinimg.com/236x/05/49/86/05498664d54894f92c6523c50c1eb9e6.jpg" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Gatito combo</h5>
+                        <p class="card-text"> Gato pegando un combo porque esta enojado</p>
+                        <a href="#" class="btn btn-outline-warning">Ver más</a>
+                    </div>
+
+                </div>
+             </div>
+             <!-- Fin del row -->
+        </div>
+        <!-- tabla responsive -->
+        <h2 class="mt-5"> Ranking de jugadores</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>#</th>
+                        <th>Jugador</th>
+                        <th>Puntaje</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Mario</td>
+                        <td>4500</td>
+                        <td><span class="badge bg-success">Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Byron</td>
+                        <td>3000</td>
+                        <td><span class="badge bg-warning text-dark">Inactivo</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Nelson</td>
+                        <td>4500</td>
+                        <td><span class="badge bg-danger">Baneado</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+        <!-- Formulario -->
+        <h2 class="mt-5">Formulario de Contacto</h2>
+        <form action="" class="rows g-3">
+            <div class="col-md-6">
+                <label for="" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required>
+            </div>
+            <div class="col-md-6">
+                <label for="" class="form-label">Correo</label>
+                <input type="email" class="form-control" id="correo" required>
+            </div>
+            <div class="col-md-12">
+                <label for="" class="form-label">Mensaje</label>
+                <textarea class="form-control" rows="5" name=""id=""></textarea>
+            </div>
+
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </div>
+        </form>
+        
+    </div>    
+    <!-- Pie de pagina -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+    <p>&copy; 2025 Todos los derechos reservados a mi, yo mismo </p>
+</footer>
+    
+    
+    
+    
+    
+    
+    <!-- DEBE IR SI O SI AL FINAL DEL BODY -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
